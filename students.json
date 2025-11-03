@@ -1,0 +1,10 @@
+{
+    "sachin": {
+        "password": "123",
+        "batch": "11"
+    },
+    "rohan": {
+        "password": "123",
+        "batch": "12"
+    }
+}
